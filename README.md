@@ -1,16 +1,17 @@
-## Hi there 👋
+# Stephen S Raman
 
-<!--
-**ssraman1977/ssraman1977** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer & Engineering Leader | .NET, Azure, Cloud Architecture
 
-Here are some ideas to get you started:
+I’m an experienced software engineer and engineering leader at **The Dev Desk LLC**, based in Irvine, California. I specialize in building scalable SaaS solutions and designing cloud architectures with Microsoft .NET and Azure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of focus
+
+- **Software engineering:** .NET and scalable application design
+- **Cloud architecture:** Azure and cloud-native solutions
+- **SaaS:** Architecture and delivery for reliable, maintainable products
+- **Engineering leadership:** Helping teams turn complex requirements into practical solutions
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/stephen-raman-0358933a/)
+- [GitHub](https://github.com/ssraman1977)
